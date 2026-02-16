@@ -1,0 +1,24 @@
+2026/01/02-14:47:03.877 3214 Reusing MANIFEST C:\Users\jgtot\AppData\Local\Temp\flutter_tools.7956a2bf\flutter_tools_chrome_device.5d2785f1\Default\IndexedDB\http_localhost_50355.indexeddb.leveldb/MANIFEST-000001
+2026/01/02-14:47:03.877 3214 Recovering log #6
+2026/01/02-14:47:03.877 3214 Reusing old log C:\Users\jgtot\AppData\Local\Temp\flutter_tools.7956a2bf\flutter_tools_chrome_device.5d2785f1\Default\IndexedDB\http_localhost_50355.indexeddb.leveldb/000006.log 
+2026/01/02-14:47:04.041 128c Level-0 table #11: started
+2026/01/02-14:47:04.044 128c Level-0 table #11: 1605 bytes OK
+2026/01/02-14:47:04.052 128c Delete type=0 #6
+2026/01/02-14:47:04.052 128c Manual compaction at level-0 from '\x00\x05\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/01/02-14:47:42.449 3214 Level-0 table #13: started
+2026/01/02-14:47:42.452 3214 Level-0 table #13: 3906 bytes OK
+2026/01/02-14:47:42.454 3214 Delete type=0 #10
+2026/01/02-14:47:42.454 128c Manual compaction at level-0 from '\x00\x06\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x07\x00\x00\x00' @ 0 : 0; will stop at '\x00\x06\x00\x00\x05' @ 258 : 1
+2026/01/02-14:47:42.454 128c Compacting 1@0 + 1@1 files
+2026/01/02-14:47:42.455 128c Generated table #14@0: 44 keys, 3596 bytes
+2026/01/02-14:47:42.455 128c Compacted 1@0 + 1@1 files => 3596 bytes
+2026/01/02-14:47:42.461 128c compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/01/02-14:47:42.461 128c Delete type=2 #13
+2026/01/02-14:47:42.462 128c Manual compaction at level-0 from '\x00\x06\x00\x00\x05' @ 258 : 1 .. '\x00\x07\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/01/02-14:48:18.456 182c Compacting 1@1 + 1@2 files
+2026/01/02-14:48:18.461 182c Generated table #15@1: 43 keys, 3832 bytes
+2026/01/02-14:48:18.462 182c Compacted 1@1 + 1@2 files => 3832 bytes
+2026/01/02-14:48:18.463 182c compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/01/02-14:48:18.464 182c Delete type=2 #8
+2026/01/02-14:48:18.464 182c Delete type=2 #11
+2026/01/02-14:48:18.464 182c Delete type=2 #14

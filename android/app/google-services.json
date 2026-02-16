@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "696502584036",
+    "project_id": "alerta-uv",
+    "storage_bucket": "alerta-uv.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:696502584036:android:1ee3dfbbfba383664462f1",
+        "android_client_info": {
+          "package_name": "Projecto.Alerta_UV_Android"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIuq8iJkg6bSkTgCzZQkAbEoP7WTXRZvA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:696502584036:android:02de335efa09d2734462f1",
+        "android_client_info": {
+          "package_name": "com.example.uv_alert_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIuq8iJkg6bSkTgCzZQkAbEoP7WTXRZvA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

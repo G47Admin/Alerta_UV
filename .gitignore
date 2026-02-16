@@ -1,0 +1,38 @@
+# Dart/Flutter/Android build artifacts
+build/
+.dart_tool/
+.flutter-plugins-dependencies
+*.apk
+*.aab
+
+# Generated files
+.gradle/
+.idea/
+local.properties
+GeneratedPluginRegistrant.*
+
+# Platform-specific generated files
+linux/flutter/generated_*
+macos/Flutter/GeneratedPluginRegistrant.swift
+windows/flutter/generated_*
+
+# Firebase
+.firebase/
+.firebaserc
+
+# IDE
+.vscode/
+.vs/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node modules
+node_modules/
+
+# Temporary files
+*.tmp
+*.log
